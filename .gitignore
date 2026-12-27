@@ -2,3 +2,6 @@
 password.py
 notebooks
 data/temp
+.venv/
+__pycache__/
+*.py[cod]
